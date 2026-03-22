@@ -260,7 +260,9 @@ $$x_{delta} = x_t - x_{t-1}$$
 
 ## 技术博客
 
-完整的技术细节和踩坑记录请查看：[项目技术博客](./公众号文章.md)
+完整的技术细节和踩坑记录：
+- [微信公众号](https://mp.weixin.qq.com/s/3FLMreoQ9skYXHJ0KHspww)
+- [知乎专栏](https://zhuanlan.zhihu.com/p/2019199066047783375)
 
 ## 致谢
 
